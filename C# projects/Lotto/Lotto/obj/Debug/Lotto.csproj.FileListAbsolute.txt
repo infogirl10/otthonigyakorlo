@@ -1,0 +1,8 @@
+C:\Users\User\Documents\C# projects\Lotto\Lotto\bin\Debug\Lotto.exe.config
+C:\Users\User\Documents\C# projects\Lotto\Lotto\bin\Debug\Lotto.exe
+C:\Users\User\Documents\C# projects\Lotto\Lotto\bin\Debug\Lotto.pdb
+C:\Users\User\Documents\C# projects\Lotto\Lotto\obj\Debug\Lotto.csproj.AssemblyReference.cache
+C:\Users\User\Documents\C# projects\Lotto\Lotto\obj\Debug\Lotto.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\C# projects\Lotto\Lotto\obj\Debug\Lotto.exe
+C:\Users\User\Documents\C# projects\Lotto\Lotto\obj\Debug\Lotto.pdb
+C:\Users\User\Documents\C# projects\Lotto\Lotto\obj\Debug\Lotto.exe.config

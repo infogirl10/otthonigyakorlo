@@ -1,0 +1,8 @@
+C:\Users\User\Documents\C# projects\Gondoltam\Gondoltam\bin\Debug\Gondoltam.exe.config
+C:\Users\User\Documents\C# projects\Gondoltam\Gondoltam\bin\Debug\Gondoltam.exe
+C:\Users\User\Documents\C# projects\Gondoltam\Gondoltam\bin\Debug\Gondoltam.pdb
+C:\Users\User\Documents\C# projects\Gondoltam\Gondoltam\obj\Debug\Gondoltam.csproj.AssemblyReference.cache
+C:\Users\User\Documents\C# projects\Gondoltam\Gondoltam\obj\Debug\Gondoltam.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\C# projects\Gondoltam\Gondoltam\obj\Debug\Gondoltam.exe
+C:\Users\User\Documents\C# projects\Gondoltam\Gondoltam\obj\Debug\Gondoltam.pdb
+C:\Users\User\Documents\C# projects\Gondoltam\Gondoltam\obj\Debug\Gondoltam.exe.config

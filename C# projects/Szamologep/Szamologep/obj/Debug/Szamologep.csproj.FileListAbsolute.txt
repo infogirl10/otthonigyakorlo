@@ -1,0 +1,7 @@
+C:\Users\User\Documents\C# projects\Szamologep\Szamologep\bin\Debug\Szamologep.exe.config
+C:\Users\User\Documents\C# projects\Szamologep\Szamologep\bin\Debug\Szamologep.exe
+C:\Users\User\Documents\C# projects\Szamologep\Szamologep\bin\Debug\Szamologep.pdb
+C:\Users\User\Documents\C# projects\Szamologep\Szamologep\obj\Debug\Szamologep.csproj.AssemblyReference.cache
+C:\Users\User\Documents\C# projects\Szamologep\Szamologep\obj\Debug\Szamologep.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\C# projects\Szamologep\Szamologep\obj\Debug\Szamologep.exe
+C:\Users\User\Documents\C# projects\Szamologep\Szamologep\obj\Debug\Szamologep.pdb
